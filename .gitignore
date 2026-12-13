@@ -1,0 +1,8 @@
+.venv/
+.build/
+.uv-cache/
+__pycache__/
+data/
+work/
+*.part
+.ruff_cache/

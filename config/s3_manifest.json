@@ -1,0 +1,745 @@
+{
+  "base_url": "https://vesuvius-challenge-open-data.s3.amazonaws.com/",
+  "objects": [
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001.h5",
+      "size": 20032035,
+      "etag": "f35c08b1f64d38c02688cb7afb188259-3"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0002/det3_0000.h5",
+      "size": 606767024,
+      "etag": "c1bf6bde9b6994c08dd5bb713018cb1d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0002/det3_0001.h5",
+      "size": 606767024,
+      "etag": "06ac628c08edfe82b1c4b217bdcca104-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0002/det3_0002.h5",
+      "size": 606767024,
+      "etag": "953a95c94c702930c7c4ca207618b00b-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0002/det3_0003.h5",
+      "size": 606767024,
+      "etag": "2c17b34c4cdf6bb8ef0bc9dcfe3886f7-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0003/det3_0000.h5",
+      "size": 606767024,
+      "etag": "e44f60a6f78929ce26a69ea2725c31ce-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0003/det3_0001.h5",
+      "size": 606767024,
+      "etag": "d15527c28772a41cf97d095ef9e96d0e-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0003/det3_0002.h5",
+      "size": 606767024,
+      "etag": "ce460942eb349497b166e0ad9d40e0ae-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0003/det3_0003.h5",
+      "size": 606767024,
+      "etag": "35b30cab745af767afcc74082dc3c776-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0003/det3_0004.h5",
+      "size": 6107952,
+      "etag": "3bca143a45a69fba86123328f914609a"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0780.h5",
+      "size": 606767024,
+      "etag": "3cad626aedd90f594321e15bc471057e-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0781.h5",
+      "size": 606767024,
+      "etag": "50cdaf28233ba1e978bc927eeb44f157-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0782.h5",
+      "size": 606767024,
+      "etag": "e74bfa74e17948b9adc426ec6b5fd42a-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0783.h5",
+      "size": 606767024,
+      "etag": "c6550a74f8254edc13c4a08530920bc5-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0784.h5",
+      "size": 606767024,
+      "etag": "dfa0d3a2af1103a3153eb13a1c4132a4-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0785.h5",
+      "size": 606767024,
+      "etag": "4c735ead06ea58d30558ac6b34720277-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0786.h5",
+      "size": 606767024,
+      "etag": "c2928d1e530dec02ff1d2d6be49dd360-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0787.h5",
+      "size": 606767024,
+      "etag": "949ca9a1dd1835424c8fe19ab2f42b0b-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0788.h5",
+      "size": 606767024,
+      "etag": "517821861e3f9e2e01ccdc0c21fcbacf-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0789.h5",
+      "size": 606767024,
+      "etag": "82f6118af4c68de4a62cbb6846e8261a-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0790.h5",
+      "size": 606767024,
+      "etag": "82ee274a828f58dddc6319109e6c4ea7-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0791.h5",
+      "size": 606767024,
+      "etag": "6c8d868253ce188e23cd7b6ce74e62bc-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0792.h5",
+      "size": 606767024,
+      "etag": "325972d8e6762e6f5bba3a7eb8884645-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0793.h5",
+      "size": 606767024,
+      "etag": "e433c632df302679cd24edb0290828b7-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0794.h5",
+      "size": 606767024,
+      "etag": "d7501df8fba9a7e9df1f3e65840e41ab-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0795.h5",
+      "size": 606767024,
+      "etag": "95dc0e3305c2ae101dab31ad59ceee2c-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0796.h5",
+      "size": 606767024,
+      "etag": "6f9e1eef0151075deed10b3d88ac6843-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0797.h5",
+      "size": 606767024,
+      "etag": "fd0cce8a7454b0aee1324cb3773c3dcc-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0798.h5",
+      "size": 606767024,
+      "etag": "ac68b37dd8dedcbfdca53c06ec0c2c5c-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0799.h5",
+      "size": 606767024,
+      "etag": "06220ec7bed1db4117c0dc02d3d5b878-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0800.h5",
+      "size": 606767024,
+      "etag": "8685b62865bc1f205afdc28416f24034-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0801.h5",
+      "size": 606767024,
+      "etag": "4fcc10487220da1925d94178c58a83a0-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0802.h5",
+      "size": 606767024,
+      "etag": "dc9bae7aeb22b5dc274ece9aa5d9d44d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0803.h5",
+      "size": 606767024,
+      "etag": "26f4bcac95139a9b4801a4304c3ea19d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0804.h5",
+      "size": 606767024,
+      "etag": "c6869fa5561e71f8a1cb3493cfd628ac-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0805.h5",
+      "size": 606767024,
+      "etag": "d7dcda8b8dac06c421ef6bc4b421861a-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0806.h5",
+      "size": 606767024,
+      "etag": "33efd260dd11e63a7f399a42c0147cb7-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0807.h5",
+      "size": 606767024,
+      "etag": "33d1382e97e2ff22b59ae039e4f01ef9-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0808.h5",
+      "size": 606767024,
+      "etag": "478ef7f22ffa706eb7df24a33166b503-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0809.h5",
+      "size": 606767024,
+      "etag": "921a90f346b64abebf2d4c9bf9aae0e3-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0810.h5",
+      "size": 606767024,
+      "etag": "c3dbc2acb474f2b63d5a39174f8a0ba3-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0811.h5",
+      "size": 606767024,
+      "etag": "a22e6c9da117970583b6db38c15f278d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0812.h5",
+      "size": 606767024,
+      "etag": "d3eb1da60aeb0a00c9f6b22376ea535f-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0813.h5",
+      "size": 606767024,
+      "etag": "34a6d635599dba7494cd7698508e4416-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0814.h5",
+      "size": 606767024,
+      "etag": "01fdca53e85b2744581caf28283cfaae-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0815.h5",
+      "size": 606767024,
+      "etag": "c8904016ead7e4f7f14fbea595dc2932-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0816.h5",
+      "size": 606767024,
+      "etag": "2ddc55f37081380fe40909b44b1adecd-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0817.h5",
+      "size": 606767024,
+      "etag": "3b44c46aef6ea4eba880573bfa72e0ed-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0818.h5",
+      "size": 606767024,
+      "etag": "5b9c9a6813e301ac55dbaaa78e7060b0-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0819.h5",
+      "size": 606767024,
+      "etag": "28179cf070662dd30a5e19993a6cdbd9-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0820.h5",
+      "size": 606767024,
+      "etag": "6ee510ee70d4bac2dce2e92c8ee47209-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0821.h5",
+      "size": 606767024,
+      "etag": "7dfdebe4cd8cdf0a5bd80ca0ce74a0dd-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0822.h5",
+      "size": 606767024,
+      "etag": "ad79bc306617e82d460899d7f5dc7ab0-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0823.h5",
+      "size": 606767024,
+      "etag": "c732f035bf4dca3341a9b4481ceda398-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0824.h5",
+      "size": 606767024,
+      "etag": "7ca808bdfa6c14122bc7fcd6320a4c93-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0825.h5",
+      "size": 606767024,
+      "etag": "7f2aadcd2b8b1fbc197fa4e8bf2c1847-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0826.h5",
+      "size": 606767024,
+      "etag": "ff30faf79ff0bcf00900bb9200fdbfa4-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0827.h5",
+      "size": 606767024,
+      "etag": "dac3b382c87fc5d896d9458535c05e91-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0828.h5",
+      "size": 606767024,
+      "etag": "cae59e4c1315c7af68dc2b94bf0ab311-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0829.h5",
+      "size": 606767024,
+      "etag": "47a98af97766eacd595fdb718667f5cc-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0830.h5",
+      "size": 606767024,
+      "etag": "9693a8f7e4be84e359d0fde6ce58a30e-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0831.h5",
+      "size": 606767024,
+      "etag": "368cd332730e3c8ef6e386440d67dd1d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0832.h5",
+      "size": 606767024,
+      "etag": "96d8af92fb617468df4857362bb8c39a-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0833.h5",
+      "size": 606767024,
+      "etag": "65c9666975770783216c1eb0f5d1eece-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0834.h5",
+      "size": 606767024,
+      "etag": "4129436be75398e6b23648ed92ce6519-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0835.h5",
+      "size": 606767024,
+      "etag": "193d31444547ccd4bf3ba87ded4e422d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0836.h5",
+      "size": 606767024,
+      "etag": "1414695e2a7d39825bd921e558d34086-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0837.h5",
+      "size": 606767024,
+      "etag": "6b27d2c8cacb0a0647b6a0e028edf7a9-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0838.h5",
+      "size": 606767024,
+      "etag": "ab4f0c625e2d4a3f90c8ceb59d175912-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0839.h5",
+      "size": 606767024,
+      "etag": "7ea423a89a1cab4f43c848263e2c083d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0840.h5",
+      "size": 606767024,
+      "etag": "e199678a154e61f49706949f5db07adc-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0841.h5",
+      "size": 606767024,
+      "etag": "6739f7af08d11b98c2b71a9d922ef4e6-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0842.h5",
+      "size": 606767024,
+      "etag": "859884ea7e024454507a987ae4bb7884-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0843.h5",
+      "size": 606767024,
+      "etag": "25d79984252799b94b55afc588573701-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0844.h5",
+      "size": 606767024,
+      "etag": "48fd3413bb8b2a52d4b87e2fff8d996a-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0845.h5",
+      "size": 606767024,
+      "etag": "11a85e8c0a15d54e5993008f1aa06602-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0846.h5",
+      "size": 606767024,
+      "etag": "957266271fee205c04eca70b61b1567b-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0847.h5",
+      "size": 606767024,
+      "etag": "dcb1e120ae72000480c6ecd098d9de15-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0848.h5",
+      "size": 606767024,
+      "etag": "db1e37aa43630bd26d9d8ff91be55822-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0849.h5",
+      "size": 606767024,
+      "etag": "97b5fb80aba77a2238cc3a60ff7aef48-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0850.h5",
+      "size": 606767024,
+      "etag": "c5cb4f4c3212556d342e7813cb5f73b7-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0851.h5",
+      "size": 606767024,
+      "etag": "b31aec41302af6b1cee464ed57f8906e-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0852.h5",
+      "size": 606767024,
+      "etag": "78183ed8e1c8f5b7438b1179eee9c74d-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0853.h5",
+      "size": 606767024,
+      "etag": "5e3c16ec6af44649b443892f5a510618-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0854.h5",
+      "size": 606767024,
+      "etag": "abd338ae7dbc8fdd8be7c79eba21e877-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0855.h5",
+      "size": 606767024,
+      "etag": "1b610b61ae5095e9f172a8f65da4a2c0-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0856.h5",
+      "size": 606767024,
+      "etag": "f4b6d16ee4254f796c9fe3a2dcc694b7-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0857.h5",
+      "size": 606767024,
+      "etag": "d160722ccafcef5984ccf17f0c8089ce-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0858.h5",
+      "size": 606767024,
+      "etag": "05752dbd4475f781842b85c0fa513767-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0859.h5",
+      "size": 606767024,
+      "etag": "4a256d466c94e05baaf779401bf921fa-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0860.h5",
+      "size": 606767024,
+      "etag": "c2b6786eb2fd9b008f10ae3b4f7a2428-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0861.h5",
+      "size": 606767024,
+      "etag": "cfde0b07cdc5a29c37b2d62d59234cf2-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0862.h5",
+      "size": 606767024,
+      "etag": "f52daa0b3d18634d040580d715ceb7a8-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0863.h5",
+      "size": 606767024,
+      "etag": "c4d7f315ec7ae5aef0fbee0d61155e02-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0864.h5",
+      "size": 606767024,
+      "etag": "8d9724c680bbcbb250e3308f19717605-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0865.h5",
+      "size": 606767024,
+      "etag": "46ca697f81303be357a6807d3e618cb6-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0866.h5",
+      "size": 606767024,
+      "etag": "ec56f962d522d34b92f53d2a83c92ffa-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0867.h5",
+      "size": 606767024,
+      "etag": "e510295ee7e3b467ba4618b55553b703-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0868.h5",
+      "size": 606767024,
+      "etag": "dc39906253bc8f34c2cde780e5a29ade-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0869.h5",
+      "size": 606767024,
+      "etag": "cc1c168ea0f67d31e0f52dfcdcc57f39-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0870.h5",
+      "size": 606767024,
+      "etag": "61c8fed918ed07ceacca6bd7f1aad55f-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0871.h5",
+      "size": 606767024,
+      "etag": "8727b8ed88e0fc054e220e557426f0f9-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0872.h5",
+      "size": 606767024,
+      "etag": "700a56a44e04cba4ddbf3decc609ea54-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0873.h5",
+      "size": 606767024,
+      "etag": "c8831d258229c92a67ab09e848b95cbe-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0874.h5",
+      "size": 606767024,
+      "etag": "5ca466770bd632e7fce73b5ccaa7cc11-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0875.h5",
+      "size": 606767024,
+      "etag": "9b331e76a0dbbaf804739db0b363a67f-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0876.h5",
+      "size": 606767024,
+      "etag": "bf92bec9f2f39e6964836de5a29f2205-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0877.h5",
+      "size": 606767024,
+      "etag": "e7e143372b6bc7eded1a194c37f05a37-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0878.h5",
+      "size": 606767024,
+      "etag": "1a82f112e019314683e319c0ad7cbc39-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0879.h5",
+      "size": 606767024,
+      "etag": "7ed42bc5b8dfd9dfb7b141d79f017a11-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0880.h5",
+      "size": 606767024,
+      "etag": "a3823e15725eeac421fbb5672c10533b-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0881.h5",
+      "size": 606767024,
+      "etag": "908f09cbeff01fa02d74275729175f9e-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0882.h5",
+      "size": 606767024,
+      "etag": "46ecddc7766f00632ec4f52c5ac0c972-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0883.h5",
+      "size": 606767024,
+      "etag": "f8d6f6af69cc8ee07ae6ff9815d47e36-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0884.h5",
+      "size": 606767024,
+      "etag": "62d0df56416d3b36f271d756afa62076-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0885.h5",
+      "size": 606767024,
+      "etag": "59d2a0a2e1c010e342ece416338b0b65-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0886.h5",
+      "size": 606767024,
+      "etag": "c3879363bed8cecde9544d8a04ac7709-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0887.h5",
+      "size": 606767024,
+      "etag": "01453dc520a01d0142a57efc1166ec3e-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0888.h5",
+      "size": 606767024,
+      "etag": "db618a58b21483456eb2a94e65c93af6-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0889.h5",
+      "size": 606767024,
+      "etag": "8814614889972831a9109913fa665910-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0890.h5",
+      "size": 606767024,
+      "etag": "35cda3a4ce9202967614002a7042402c-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0891.h5",
+      "size": 606767024,
+      "etag": "be182bee48f7c2da36033d9e842f6590-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0892.h5",
+      "size": 606767024,
+      "etag": "780d43e50d0fdf4991d5725a4e7705d9-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0893.h5",
+      "size": 606767024,
+      "etag": "f45e92b1544219e66abc1e146b8b0148-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0894.h5",
+      "size": 606767024,
+      "etag": "4ae1a5883bc85a901eed1d3887190ae8-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0895.h5",
+      "size": 606767024,
+      "etag": "b5c703c51d7caf570d1930108a4831ab-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0896.h5",
+      "size": 606767024,
+      "etag": "2bf16df3d03dcd0868d9853376d8b073-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0897.h5",
+      "size": 606767024,
+      "etag": "1b850876b6fba45be673d5b71ba10e51-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0898.h5",
+      "size": 606767024,
+      "etag": "a36ccd36cc5f71d02add062d3511421e-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0899.h5",
+      "size": 606767024,
+      "etag": "6a5710878bb7cc7d3d86e4fce27e12c0-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0900.h5",
+      "size": 606767024,
+      "etag": "325873a062f7504cc0b032d80588aa14-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0901.h5",
+      "size": 606767024,
+      "etag": "d5ae449ed8f1423b97f72d6dd3e899b1-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0902.h5",
+      "size": 606767024,
+      "etag": "aae8a8e07af7cfa4282e766f3787cdf9-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0903.h5",
+      "size": 606767024,
+      "etag": "2e4c87f71b4a0f3244c1f8a8750cdf97-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0904.h5",
+      "size": 606767024,
+      "etag": "164842aa7bf6c9f3ca4350659ccfd46f-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0905.h5",
+      "size": 606767024,
+      "etag": "e61864f0ab774b585ac6c881ecf983ef-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0906.h5",
+      "size": 606767024,
+      "etag": "eb3deaf47bd3cdd7bae1be06fd4f0681-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0907.h5",
+      "size": 606767024,
+      "etag": "c32ffac344dde525b99be3859085abac-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0908.h5",
+      "size": 606767024,
+      "etag": "37f7152df45b1269a5ba793f7dff9fa5-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0005/det3_0909.h5",
+      "size": 606767024,
+      "etag": "eed844bb99e9c8f5f93c84bf67b6b088-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0007/det3_0000.h5",
+      "size": 606767024,
+      "etag": "a9e1ecec97a75850c1121d1cc7283cc1-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0007/det3_0001.h5",
+      "size": 606767024,
+      "etag": "47bc6f4cb5fbff757ddca6b4635905c7-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0007/det3_0002.h5",
+      "size": 606767024,
+      "etag": "e4cd7ceed10dc5f9de8c7669c4bdd58a-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0007/det3_0003.h5",
+      "size": 606767024,
+      "etag": "a15a8a57c044193a0fe843db68b3e2b5-73"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA_0001/scan0007/det3_0004.h5",
+      "size": 6107952,
+      "etag": "341ace3b40dbea144547d07564546f3c"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/HA/in1215_SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_HA.h5",
+      "size": 11896,
+      "etag": "b8d8174bacdc4daebdbcce09ae5ac823"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/TA/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_TA_0001/SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_TA_0001.h5",
+      "size": 20170879,
+      "etag": "5a109bff6ac634c58026199042d41cea-3"
+    },
+    {
+      "key": "PHerc0306B/projections/20250510062844/TA/in1215_SCROLLS_TA_HEL_4.320um_1.0m_116keV_binmean_2_PHerc0306B_TA.h5",
+      "size": 11896,
+      "etag": "b095e2aedcfb41772031f805f73c2c36"
+    }
+  ]
+}
